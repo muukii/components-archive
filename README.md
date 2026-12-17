@@ -15,3 +15,7 @@ Open `Closeup.xcodeproj` in Xcode with Swift 6.3 or later. Run the Closeup schem
 - **Storybook** — Browse the SwiftUI previews with [swift-storybook](https://github.com/eure/swift-storybook). Add a named `#Preview` in the app target to include another component.
 
 The Xcode project is checked in. After adding files under `App/`, run `xcodegen generate` from this directory to refresh the project.
+
+## Design
+
+[UI 設計原則と作例ごとの確認方法](DESIGN_SHEET.md)
