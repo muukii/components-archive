@@ -1,0 +1,15 @@
+{
+  "originHash" : "abc64a4b0f08464cf7326a91e12a02182258209ce4b4fed800062d89290b521e",
+  "pins" : [
+    {
+      "identity" : "swift-storybook",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/eure/swift-storybook.git",
+      "state" : {
+        "revision" : "900a2fcdeed5b0c69f31a78b7a07735889ad4896",
+        "version" : "3.5.0"
+      }
+    }
+  ],
+  "version" : 3
+}

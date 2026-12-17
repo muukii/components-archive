@@ -1,0 +1,21 @@
+name: Closeup
+packages:
+  swift-storybook:
+    url: https://github.com/eure/swift-storybook.git
+    exactVersion: 3.5.0
+targets:
+  Closeup:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [App]
+    dependencies:
+      - package: swift-storybook
+        product: StorybookKit
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: studio.closeup.shots
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_UILaunchScreen_Generation: YES
+      INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+      ENABLE_PREVIEWS: YES
+      SWIFT_VERSION: "5.0"
