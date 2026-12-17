@@ -63,8 +63,8 @@ struct VoiceNote: View {
         }
         .buttonStyle(.plain)
         .padding(14)
-        .background(.white.opacity(0.94), in: RoundedRectangle(cornerRadius: 24))
-        .overlay(RoundedRectangle(cornerRadius: 24).strokeBorder(.white, lineWidth: 0.7))
+        .background(.white.opacity(0.94), in: RoundedRectangle(cornerRadius: 24, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).strokeBorder(.white, lineWidth: 0.7))
         .compositingGroup().shadow(color: finish.dark.opacity(0.24), radius: 11, y: 6)
     }
 
@@ -97,7 +97,7 @@ struct Shot: View {
                     }
                     .foregroundStyle(.black.opacity(0.32))
                     .frame(width: 130, height: 340)
-                    .background(.white, in: RoundedRectangle(cornerRadius: 23))
+                    .background(.white, in: RoundedRectangle(cornerRadius: 23, style: .continuous))
                     .shadow(color: .black.opacity(0.17), radius: 10, y: 5)
                 }
                 VStack(alignment: .leading, spacing: 0) {
@@ -123,8 +123,8 @@ struct Shot: View {
                     Spacer()
                 }
                 .frame(width: 420, height: 340, alignment: .topLeading)
-                .background(LinearGradient(colors: [.white.opacity(0.15), .white.opacity(0.025)], startPoint: .topLeading, endPoint: .bottomTrailing), in: RoundedRectangle(cornerRadius: 23))
-                .overlay(RoundedRectangle(cornerRadius: 23).strokeBorder(.white.opacity(0.26), lineWidth: 0.8))
+                .background(LinearGradient(colors: [.white.opacity(0.15), .white.opacity(0.025)], startPoint: .topLeading, endPoint: .bottomTrailing), in: RoundedRectangle(cornerRadius: 23, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: 23, style: .continuous).strokeBorder(.white.opacity(0.26), lineWidth: 0.8))
                 .compositingGroup().shadow(color: .black.opacity(0.12), radius: 12, y: 6)
             }
             .buttonStyle(.plain)
@@ -175,7 +175,7 @@ struct Studio: View {
             NavigationStack {
                 ScrollView {
                     VStack(spacing: 24) {
-                        canvas.clipShape(RoundedRectangle(cornerRadius: 16))
+                        canvas.clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                         Picker("Finish", selection: $finish) {
                             ForEach(Finish.allCases, id: \.self) { Text($0.rawValue) }
                         }.pickerStyle(.segmented)
