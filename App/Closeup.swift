@@ -12,7 +12,7 @@ import StorybookKit
                     LinearGradient(colors: [finish.dark, finish.light], startPoint: .topTrailing, endPoint: .bottomLeading)
                         .overlay(Image(decorative: BackgroundTexture.grain, scale: 4).resizable(resizingMode: .tile).opacity(0.055))
                 }
-            } + [.init("Forest") { ForestBackground() }]
+            } + [.init("Forest") { ForestBackground() }, .init("Paper") { PaperBackground() }]
         )
     }
 

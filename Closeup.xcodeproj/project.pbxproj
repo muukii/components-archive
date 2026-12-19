@@ -8,39 +8,117 @@
 
 /* Begin PBXBuildFile section */
 		03122BD59606491CB1F8CA23 /* MacStudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E2EC1531BB09862A8A885F7 /* MacStudio.swift */; };
+		0480FFD4BDA2828603C02BBB /* ArtifactRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB6BA7C067818CEB86627F1 /* ArtifactRow.swift */; };
+		061F79C25B14E9F3C6FEC122 /* ToolRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B46E917EB2D2E31DE068BBED /* ToolRow.swift */; };
+		1265CEA68355B0902F3B65C4 /* ArtifactRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB6BA7C067818CEB86627F1 /* ArtifactRow.swift */; };
 		1CA91B9892FDA4852FCCB847 /* ChatHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFCDC7576F0210933C92B280 /* ChatHeader.swift */; };
+		1CF88203CD6E49DCD3132488 /* ToolRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B46E917EB2D2E31DE068BBED /* ToolRow.swift */; };
+		28923B972CD812B8A746A3F3 /* AvatarStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61953D3D83FB43F8F4B537BA /* AvatarStack.swift */; };
 		2A408970C9B4D09010D9A67F /* OnlineBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = A452407ED5C2FD212974754A /* OnlineBadge.swift */; };
+		2AE31C0686D1CBD5A88E2B72 /* ToolGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8625858AD0DE3D13591343E /* ToolGrid.swift */; };
+		2BA3125B988E1C14138154B6 /* ConnectorMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8036821A2B6D2E5947ECA5AA /* ConnectorMark.swift */; };
 		2C2BAED9CD98A257F2FD1B33 /* TeamRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B059167A6AD50F682A26DF98 /* TeamRow.swift */; };
+		2D8B70291BEFD359E0AD6DAE /* SharedProjects.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A65962DF44AC3D7EEE5895F /* SharedProjects.swift */; };
+		30A86141144701D2DC7F154F /* BackButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87398C31B346DF07F24606B3 /* BackButton.swift */; };
+		340CFB7BB725CA19EB542E60 /* MemberAvatar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11544FF7C817F273B519736 /* MemberAvatar.swift */; };
+		396F7FD33A3724C0EF63CC3D /* SharedThreads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 579B0D9D4D24DD7788A2D0C9 /* SharedThreads.swift */; };
+		45357C4C72697EB2CAE7ACB9 /* ToolIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF07754C00986C1576765D36 /* ToolIcon.swift */; };
 		485F9C18A4624A585EEDF24D /* Closeup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BFA78A38B9CB19D6A8AF66D /* Closeup.swift */; };
+		4E45C8C759D92D7D730B523B /* ShowAllButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E36763A3A72DBDA7F560D7B /* ShowAllButton.swift */; };
 		4F95FE231C79698D13B14506 /* MacStudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E2EC1531BB09862A8A885F7 /* MacStudio.swift */; };
 		50BA18BBCEC30AD9625FABD2 /* Backgrounds.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA350C323FB186F08B5EE9B /* Backgrounds.swift */; };
+		53DD529ACA9134B0291D9085 /* ConnectionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33107E6FD0D6E72DEB9D1616 /* ConnectionButton.swift */; };
+		5608020F088E8493659F63A8 /* ReactionPill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4444BAD174217069FE9FD494 /* ReactionPill.swift */; };
+		5A642A2ED374BDEA8B002B7B /* EarlyAccessBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0688ED9C3D28F8BE615264C4 /* EarlyAccessBadge.swift */; };
+		5B289B9FF6431AD4EF839B70 /* ProjectRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 639AE10BF241C4CBDE84BAE1 /* ProjectRow.swift */; };
+		5E068D2F9ADE954D3A6F14BD /* ConnectionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33107E6FD0D6E72DEB9D1616 /* ConnectionButton.swift */; };
+		64E9F7BE3F12BAA92B83E8FF /* ReactionPill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4444BAD174217069FE9FD494 /* ReactionPill.swift */; };
+		64EE5BDE78373F52ADEE7097 /* StepIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C009EFFEE89BD76AECD30345 /* StepIndicator.swift */; };
+		6D451BB8946D9312844FEC6B /* ToolIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF07754C00986C1576765D36 /* ToolIcon.swift */; };
+		72D34DA83BFAF4644CD5A713 /* CollaborationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7CA7613E38C0C2586CB5110 /* CollaborationCard.swift */; };
 		73A8D46BCF1A1870D838AE89 /* OnlineBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = A452407ED5C2FD212974754A /* OnlineBadge.swift */; };
+		769AA63A17875799700A5B88 /* ThreadBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF61C75A46C02FBBE0D4037 /* ThreadBubble.swift */; };
+		77BB62192C499B4576389DFB /* ContinueButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B48B9F8DECF3BBBCC383D249 /* ContinueButton.swift */; };
+		82804EBE2AA8CCCC4DE5C131 /* AvatarStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61953D3D83FB43F8F4B537BA /* AvatarStack.swift */; };
 		84FC510C4D7F1013CD52812F /* Backgrounds.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA350C323FB186F08B5EE9B /* Backgrounds.swift */; };
 		86848950672EE8B77204BCB7 /* StorybookKit in Frameworks */ = {isa = PBXBuildFile; productRef = 56380961AFEA9A87EA60F1E3 /* StorybookKit */; };
+		8C1FB5F439DE8C3E46EC050D /* SharedArtifacts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81868AB8F831DF03777FF727 /* SharedArtifacts.swift */; };
+		8C4568246759E38A71D87628 /* MemberAvatar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11544FF7C817F273B519736 /* MemberAvatar.swift */; };
+		8E5F966DB0C214F6A13524E8 /* ConnectorMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8036821A2B6D2E5947ECA5AA /* ConnectorMark.swift */; };
 		8F88DCC96A173B20F1D81DFA /* ComposeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC40C107E2BA3C72AFC23015 /* ComposeButton.swift */; };
+		902E85490E1DE1F9123039D1 /* SharedArtifacts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81868AB8F831DF03777FF727 /* SharedArtifacts.swift */; };
 		9082069F08A47AFE98C40ED5 /* ChatHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFCDC7576F0210933C92B280 /* ChatHeader.swift */; };
+		92080A4E437A40BC4ED89ED2 /* ActivityGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = F78BBA772AD9BF036F2955D5 /* ActivityGrid.swift */; };
+		94980C538CA43B6AA79E5E8A /* EarlyAccessButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = E830D9715A138A39C1D134B7 /* EarlyAccessButton.swift */; };
+		989F7D711F0C9B88F3EE93F9 /* ProjectRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 639AE10BF241C4CBDE84BAE1 /* ProjectRow.swift */; };
+		996B2B45A168A2C939292CBE /* EarlyAccessBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0688ED9C3D28F8BE615264C4 /* EarlyAccessBadge.swift */; };
+		9A6A13467CA510401E187094 /* SharedProjects.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A65962DF44AC3D7EEE5895F /* SharedProjects.swift */; };
+		A0808108E2A2198AC8DDE949 /* TeamsHeading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 076E96C801ABC8B3CEF5B605 /* TeamsHeading.swift */; };
+		A70908451A4FA25A5E7E686E /* OnboardingButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F77B14FC5D8B1E04D0535DF /* OnboardingButtonStyle.swift */; };
 		A9EE47476761C9530FB55155 /* PostFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0AD0E804034359A1B7E9A0 /* PostFormat.swift */; };
+		AB98A3CED4F303F45A120EF4 /* EarlyAccessButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = E830D9715A138A39C1D134B7 /* EarlyAccessButton.swift */; };
 		AEE643CEA88450962639CA0F /* PostFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0AD0E804034359A1B7E9A0 /* PostFormat.swift */; };
+		B234EF028AEF2229E8B14C0D /* AddButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E48C610D724FDD187C8F52 /* AddButton.swift */; };
+		B2736C972B73136AC34B944E /* ActivityGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = F78BBA772AD9BF036F2955D5 /* ActivityGrid.swift */; };
 		B32B7FE3B7CA016AAF2A4AB0 /* Closeup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BFA78A38B9CB19D6A8AF66D /* Closeup.swift */; };
+		B5881833145C5ADF10310DE2 /* CollaborationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7CA7613E38C0C2586CB5110 /* CollaborationCard.swift */; };
+		BA12AA37D0CA07DF2BC5752E /* ToolHeading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69F54F973947FD5AD42E5115 /* ToolHeading.swift */; };
+		C454AC3361AB0EEF493ED145 /* AddButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E48C610D724FDD187C8F52 /* AddButton.swift */; };
 		C5445144A2066934FB3AC270 /* TeamRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B059167A6AD50F682A26DF98 /* TeamRow.swift */; };
+		C674C76AC1092F330151902D /* ToolHeading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69F54F973947FD5AD42E5115 /* ToolHeading.swift */; };
+		C75B7573F4ACBAAF3E5ECFDA /* ThreadBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF61C75A46C02FBBE0D4037 /* ThreadBubble.swift */; };
+		CAFA68E99954D68B50B8299D /* ToolGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8625858AD0DE3D13591343E /* ToolGrid.swift */; };
 		CB8A9E35C32BDE05193BD8A5 /* Studio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F2313B781F9E535E1D5A834 /* Studio.swift */; };
+		D6B5D9FBC0B2C77C203D7F7A /* StepIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C009EFFEE89BD76AECD30345 /* StepIndicator.swift */; };
+		D9599C8D9AA601482D432F07 /* TeamsHeading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 076E96C801ABC8B3CEF5B605 /* TeamsHeading.swift */; };
 		DC30FA88FBA5E3EFAF60F36C /* Studio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F2313B781F9E535E1D5A834 /* Studio.swift */; };
+		DF8F59F8CF3683BB62E66FAB /* BackButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87398C31B346DF07F24606B3 /* BackButton.swift */; };
 		EBD10CB3261D9F434B05EA57 /* StorybookKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7030B04AC13EB0386DB06AFF /* StorybookKit */; };
+		ECAAA02A894891506123C1F9 /* ContinueButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B48B9F8DECF3BBBCC383D249 /* ContinueButton.swift */; };
+		EE6F1DC546B67A2335A46B44 /* ShowAllButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E36763A3A72DBDA7F560D7B /* ShowAllButton.swift */; };
+		F081DF5FEEF896CDF9831078 /* OnboardingButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F77B14FC5D8B1E04D0535DF /* OnboardingButtonStyle.swift */; };
 		FC4E312FA8E42ECB786846EA /* ComposeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC40C107E2BA3C72AFC23015 /* ComposeButton.swift */; };
+		FD36E5F3DEA87A6509182DE7 /* SharedThreads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 579B0D9D4D24DD7788A2D0C9 /* SharedThreads.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0688ED9C3D28F8BE615264C4 /* EarlyAccessBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarlyAccessBadge.swift; sourceTree = "<group>"; };
+		076E96C801ABC8B3CEF5B605 /* TeamsHeading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamsHeading.swift; sourceTree = "<group>"; };
+		0E36763A3A72DBDA7F560D7B /* ShowAllButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowAllButton.swift; sourceTree = "<group>"; };
+		0F77B14FC5D8B1E04D0535DF /* OnboardingButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingButtonStyle.swift; sourceTree = "<group>"; };
+		17E48C610D724FDD187C8F52 /* AddButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddButton.swift; sourceTree = "<group>"; };
+		33107E6FD0D6E72DEB9D1616 /* ConnectionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionButton.swift; sourceTree = "<group>"; };
 		3E2EC1531BB09862A8A885F7 /* MacStudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacStudio.swift; sourceTree = "<group>"; };
+		4444BAD174217069FE9FD494 /* ReactionPill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReactionPill.swift; sourceTree = "<group>"; };
 		4864B41E2BF4439CB8911C1A /* Closeup.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Closeup.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		579B0D9D4D24DD7788A2D0C9 /* SharedThreads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedThreads.swift; sourceTree = "<group>"; };
+		5DB6BA7C067818CEB86627F1 /* ArtifactRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtifactRow.swift; sourceTree = "<group>"; };
+		61953D3D83FB43F8F4B537BA /* AvatarStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarStack.swift; sourceTree = "<group>"; };
+		639AE10BF241C4CBDE84BAE1 /* ProjectRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectRow.swift; sourceTree = "<group>"; };
+		69F54F973947FD5AD42E5115 /* ToolHeading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolHeading.swift; sourceTree = "<group>"; };
+		6A65962DF44AC3D7EEE5895F /* SharedProjects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedProjects.swift; sourceTree = "<group>"; };
 		7F2313B781F9E535E1D5A834 /* Studio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Studio.swift; sourceTree = "<group>"; };
+		8036821A2B6D2E5947ECA5AA /* ConnectorMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectorMark.swift; sourceTree = "<group>"; };
+		81868AB8F831DF03777FF727 /* SharedArtifacts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedArtifacts.swift; sourceTree = "<group>"; };
+		87398C31B346DF07F24606B3 /* BackButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackButton.swift; sourceTree = "<group>"; };
 		8BFA78A38B9CB19D6A8AF66D /* Closeup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Closeup.swift; sourceTree = "<group>"; };
 		A452407ED5C2FD212974754A /* OnlineBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineBadge.swift; sourceTree = "<group>"; };
 		ADC58203AE81E1DE7EFC4440 /* CloseupMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CloseupMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B059167A6AD50F682A26DF98 /* TeamRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamRow.swift; sourceTree = "<group>"; };
+		B11544FF7C817F273B519736 /* MemberAvatar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemberAvatar.swift; sourceTree = "<group>"; };
+		B46E917EB2D2E31DE068BBED /* ToolRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolRow.swift; sourceTree = "<group>"; };
+		B48B9F8DECF3BBBCC383D249 /* ContinueButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinueButton.swift; sourceTree = "<group>"; };
+		BAF61C75A46C02FBBE0D4037 /* ThreadBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreadBubble.swift; sourceTree = "<group>"; };
+		BF07754C00986C1576765D36 /* ToolIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolIcon.swift; sourceTree = "<group>"; };
+		C009EFFEE89BD76AECD30345 /* StepIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepIndicator.swift; sourceTree = "<group>"; };
+		C8625858AD0DE3D13591343E /* ToolGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolGrid.swift; sourceTree = "<group>"; };
 		CCA350C323FB186F08B5EE9B /* Backgrounds.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Backgrounds.swift; sourceTree = "<group>"; };
 		D16777C3E870EF3090FB0A7C /* swift-storybook */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "swift-storybook"; path = "../swift-storybook"; sourceTree = SOURCE_ROOT; };
 		DFCDC7576F0210933C92B280 /* ChatHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatHeader.swift; sourceTree = "<group>"; };
+		E830D9715A138A39C1D134B7 /* EarlyAccessButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EarlyAccessButton.swift; sourceTree = "<group>"; };
 		EE0AD0E804034359A1B7E9A0 /* PostFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostFormat.swift; sourceTree = "<group>"; };
+		F78BBA772AD9BF036F2955D5 /* ActivityGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityGrid.swift; sourceTree = "<group>"; };
+		F7CA7613E38C0C2586CB5110 /* CollaborationCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollaborationCard.swift; sourceTree = "<group>"; };
 		FC40C107E2BA3C72AFC23015 /* ComposeButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposeButton.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -64,12 +142,52 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0D8AF5926DCB264427C0E86F /* ThreadBubble */ = {
+			isa = PBXGroup;
+			children = (
+				BAF61C75A46C02FBBE0D4037 /* ThreadBubble.swift */,
+			);
+			path = ThreadBubble;
+			sourceTree = "<group>";
+		};
+		0ED392613E353A62CA296C21 /* SharedArtifacts */ = {
+			isa = PBXGroup;
+			children = (
+				81868AB8F831DF03777FF727 /* SharedArtifacts.swift */,
+			);
+			path = SharedArtifacts;
+			sourceTree = "<group>";
+		};
 		0FA83EA3816F2B319EDCC58C /* ChatHeader */ = {
 			isa = PBXGroup;
 			children = (
 				DFCDC7576F0210933C92B280 /* ChatHeader.swift */,
 			);
 			path = ChatHeader;
+			sourceTree = "<group>";
+		};
+		122CA204B4C3C5F269522F85 /* SharedThreads */ = {
+			isa = PBXGroup;
+			children = (
+				579B0D9D4D24DD7788A2D0C9 /* SharedThreads.swift */,
+			);
+			path = SharedThreads;
+			sourceTree = "<group>";
+		};
+		1A0FF7BFB5AF91E88940BE80 /* MemberAvatar */ = {
+			isa = PBXGroup;
+			children = (
+				B11544FF7C817F273B519736 /* MemberAvatar.swift */,
+			);
+			path = MemberAvatar;
+			sourceTree = "<group>";
+		};
+		286151277A20E91F475E1475 /* EarlyAccessButton */ = {
+			isa = PBXGroup;
+			children = (
+				E830D9715A138A39C1D134B7 /* EarlyAccessButton.swift */,
+			);
+			path = EarlyAccessButton;
 			sourceTree = "<group>";
 		};
 		29B567875F342EBAE2FAB1C3 /* Products */ = {
@@ -79,6 +197,38 @@
 				ADC58203AE81E1DE7EFC4440 /* CloseupMac.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		37480EA3EBCDDDAF6D6146BA /* ReactionPill */ = {
+			isa = PBXGroup;
+			children = (
+				4444BAD174217069FE9FD494 /* ReactionPill.swift */,
+			);
+			path = ReactionPill;
+			sourceTree = "<group>";
+		};
+		4710CC63DAB4CFC23DFCC56B /* ProjectRow */ = {
+			isa = PBXGroup;
+			children = (
+				639AE10BF241C4CBDE84BAE1 /* ProjectRow.swift */,
+			);
+			path = ProjectRow;
+			sourceTree = "<group>";
+		};
+		4C6A4F5195A882904DD753DB /* StepIndicator */ = {
+			isa = PBXGroup;
+			children = (
+				C009EFFEE89BD76AECD30345 /* StepIndicator.swift */,
+			);
+			path = StepIndicator;
+			sourceTree = "<group>";
+		};
+		888BFD998D0F88F648231BAF /* ConnectorMark */ = {
+			isa = PBXGroup;
+			children = (
+				8036821A2B6D2E5947ECA5AA /* ConnectorMark.swift */,
+			);
+			path = ConnectorMark;
 			sourceTree = "<group>";
 		};
 		88B6B282C4B26879E6A0A205 /* App */ = {
@@ -104,12 +254,68 @@
 		918CFB59570AE3BC669FACFC /* Works */ = {
 			isa = PBXGroup;
 			children = (
+				9C79D2B1855ACF64EC8C8F18 /* ActivityGrid */,
+				D372F3F2067D204CD07621E3 /* AddButton */,
+				BB56E40ADA071471759A2EDB /* ArtifactRow */,
+				E8CC04B7DC75C495F4F16A20 /* AvatarStack */,
+				E3532D9A982120899EF1391F /* BackButton */,
 				0FA83EA3816F2B319EDCC58C /* ChatHeader */,
 				F4871BF65D7730D7BD1791CA /* ComposeButton */,
+				E3EBA56DBBEF6813D1174347 /* ConnectionButton */,
+				888BFD998D0F88F648231BAF /* ConnectorMark */,
+				96EEAD1EAB8F87C1B402DD15 /* ContinueButton */,
+				AFD4B1EC3080E8ECAF45D481 /* EarlyAccessBadge */,
+				286151277A20E91F475E1475 /* EarlyAccessButton */,
+				1A0FF7BFB5AF91E88940BE80 /* MemberAvatar */,
 				A56B66EC5A4BE4CDCAE17FC8 /* OnlineBadge */,
+				4710CC63DAB4CFC23DFCC56B /* ProjectRow */,
+				37480EA3EBCDDDAF6D6146BA /* ReactionPill */,
+				0ED392613E353A62CA296C21 /* SharedArtifacts */,
+				99521171ED3EFD9E53EC6D7D /* SharedProjects */,
+				122CA204B4C3C5F269522F85 /* SharedThreads */,
+				D23303BFE8F755DAEB919E02 /* ShowAllButton */,
+				4C6A4F5195A882904DD753DB /* StepIndicator */,
 				CAD0FE7C10F6382A341907F0 /* TeamRow */,
+				AA0B83F820A57725801B5320 /* TeamsHeading */,
+				0D8AF5926DCB264427C0E86F /* ThreadBubble */,
+				9FFE94F928012ECBC58DA7EC /* ToolGrid */,
+				FD90E947B95F0A5406F558F7 /* ToolHeading */,
+				D744C264ED5E9763086E0C3D /* ToolIcon */,
+				CFE1506EEE7B4DD5A4460BFE /* ToolRow */,
 			);
 			path = Works;
+			sourceTree = "<group>";
+		};
+		96EEAD1EAB8F87C1B402DD15 /* ContinueButton */ = {
+			isa = PBXGroup;
+			children = (
+				B48B9F8DECF3BBBCC383D249 /* ContinueButton.swift */,
+			);
+			path = ContinueButton;
+			sourceTree = "<group>";
+		};
+		99521171ED3EFD9E53EC6D7D /* SharedProjects */ = {
+			isa = PBXGroup;
+			children = (
+				6A65962DF44AC3D7EEE5895F /* SharedProjects.swift */,
+			);
+			path = SharedProjects;
+			sourceTree = "<group>";
+		};
+		9C79D2B1855ACF64EC8C8F18 /* ActivityGrid */ = {
+			isa = PBXGroup;
+			children = (
+				F78BBA772AD9BF036F2955D5 /* ActivityGrid.swift */,
+			);
+			path = ActivityGrid;
+			sourceTree = "<group>";
+		};
+		9FFE94F928012ECBC58DA7EC /* ToolGrid */ = {
+			isa = PBXGroup;
+			children = (
+				C8625858AD0DE3D13591343E /* ToolGrid.swift */,
+			);
+			path = ToolGrid;
 			sourceTree = "<group>";
 		};
 		A56B66EC5A4BE4CDCAE17FC8 /* OnlineBadge */ = {
@@ -118,6 +324,30 @@
 				A452407ED5C2FD212974754A /* OnlineBadge.swift */,
 			);
 			path = OnlineBadge;
+			sourceTree = "<group>";
+		};
+		AA0B83F820A57725801B5320 /* TeamsHeading */ = {
+			isa = PBXGroup;
+			children = (
+				076E96C801ABC8B3CEF5B605 /* TeamsHeading.swift */,
+			);
+			path = TeamsHeading;
+			sourceTree = "<group>";
+		};
+		AFD4B1EC3080E8ECAF45D481 /* EarlyAccessBadge */ = {
+			isa = PBXGroup;
+			children = (
+				0688ED9C3D28F8BE615264C4 /* EarlyAccessBadge.swift */,
+			);
+			path = EarlyAccessBadge;
+			sourceTree = "<group>";
+		};
+		BB56E40ADA071471759A2EDB /* ArtifactRow */ = {
+			isa = PBXGroup;
+			children = (
+				5DB6BA7C067818CEB86627F1 /* ArtifactRow.swift */,
+			);
+			path = ArtifactRow;
 			sourceTree = "<group>";
 		};
 		C5F3968F0B61023F62E000E5 /* Packages */ = {
@@ -136,12 +366,46 @@
 			path = TeamRow;
 			sourceTree = "<group>";
 		};
+		CFE1506EEE7B4DD5A4460BFE /* ToolRow */ = {
+			isa = PBXGroup;
+			children = (
+				B46E917EB2D2E31DE068BBED /* ToolRow.swift */,
+			);
+			path = ToolRow;
+			sourceTree = "<group>";
+		};
 		D00F93CB02A45A2EDF0E6F93 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
 				CCA350C323FB186F08B5EE9B /* Backgrounds.swift */,
+				F7CA7613E38C0C2586CB5110 /* CollaborationCard.swift */,
+				0F77B14FC5D8B1E04D0535DF /* OnboardingButtonStyle.swift */,
 			);
 			path = Shared;
+			sourceTree = "<group>";
+		};
+		D23303BFE8F755DAEB919E02 /* ShowAllButton */ = {
+			isa = PBXGroup;
+			children = (
+				0E36763A3A72DBDA7F560D7B /* ShowAllButton.swift */,
+			);
+			path = ShowAllButton;
+			sourceTree = "<group>";
+		};
+		D372F3F2067D204CD07621E3 /* AddButton */ = {
+			isa = PBXGroup;
+			children = (
+				17E48C610D724FDD187C8F52 /* AddButton.swift */,
+			);
+			path = AddButton;
+			sourceTree = "<group>";
+		};
+		D744C264ED5E9763086E0C3D /* ToolIcon */ = {
+			isa = PBXGroup;
+			children = (
+				BF07754C00986C1576765D36 /* ToolIcon.swift */,
+			);
+			path = ToolIcon;
 			sourceTree = "<group>";
 		};
 		E0CBFA06C03B4B653107331A /* Mac */ = {
@@ -150,6 +414,30 @@
 				3E2EC1531BB09862A8A885F7 /* MacStudio.swift */,
 			);
 			path = Mac;
+			sourceTree = "<group>";
+		};
+		E3532D9A982120899EF1391F /* BackButton */ = {
+			isa = PBXGroup;
+			children = (
+				87398C31B346DF07F24606B3 /* BackButton.swift */,
+			);
+			path = BackButton;
+			sourceTree = "<group>";
+		};
+		E3EBA56DBBEF6813D1174347 /* ConnectionButton */ = {
+			isa = PBXGroup;
+			children = (
+				33107E6FD0D6E72DEB9D1616 /* ConnectionButton.swift */,
+			);
+			path = ConnectionButton;
+			sourceTree = "<group>";
+		};
+		E8CC04B7DC75C495F4F16A20 /* AvatarStack */ = {
+			isa = PBXGroup;
+			children = (
+				61953D3D83FB43F8F4B537BA /* AvatarStack.swift */,
+			);
+			path = AvatarStack;
 			sourceTree = "<group>";
 		};
 		F1E63333F0833BC3D78113E2 = {
@@ -168,6 +456,14 @@
 				FC40C107E2BA3C72AFC23015 /* ComposeButton.swift */,
 			);
 			path = ComposeButton;
+			sourceTree = "<group>";
+		};
+		FD90E947B95F0A5406F558F7 /* ToolHeading */ = {
+			isa = PBXGroup;
+			children = (
+				69F54F973947FD5AD42E5115 /* ToolHeading.swift */,
+			);
+			path = ToolHeading;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -248,15 +544,41 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B2736C972B73136AC34B944E /* ActivityGrid.swift in Sources */,
+				C454AC3361AB0EEF493ED145 /* AddButton.swift in Sources */,
+				0480FFD4BDA2828603C02BBB /* ArtifactRow.swift in Sources */,
+				82804EBE2AA8CCCC4DE5C131 /* AvatarStack.swift in Sources */,
+				30A86141144701D2DC7F154F /* BackButton.swift in Sources */,
 				50BA18BBCEC30AD9625FABD2 /* Backgrounds.swift in Sources */,
 				9082069F08A47AFE98C40ED5 /* ChatHeader.swift in Sources */,
 				485F9C18A4624A585EEDF24D /* Closeup.swift in Sources */,
+				72D34DA83BFAF4644CD5A713 /* CollaborationCard.swift in Sources */,
 				FC4E312FA8E42ECB786846EA /* ComposeButton.swift in Sources */,
+				53DD529ACA9134B0291D9085 /* ConnectionButton.swift in Sources */,
+				2BA3125B988E1C14138154B6 /* ConnectorMark.swift in Sources */,
+				ECAAA02A894891506123C1F9 /* ContinueButton.swift in Sources */,
+				5A642A2ED374BDEA8B002B7B /* EarlyAccessBadge.swift in Sources */,
+				AB98A3CED4F303F45A120EF4 /* EarlyAccessButton.swift in Sources */,
 				03122BD59606491CB1F8CA23 /* MacStudio.swift in Sources */,
+				340CFB7BB725CA19EB542E60 /* MemberAvatar.swift in Sources */,
+				F081DF5FEEF896CDF9831078 /* OnboardingButtonStyle.swift in Sources */,
 				2A408970C9B4D09010D9A67F /* OnlineBadge.swift in Sources */,
 				AEE643CEA88450962639CA0F /* PostFormat.swift in Sources */,
+				5B289B9FF6431AD4EF839B70 /* ProjectRow.swift in Sources */,
+				64E9F7BE3F12BAA92B83E8FF /* ReactionPill.swift in Sources */,
+				8C1FB5F439DE8C3E46EC050D /* SharedArtifacts.swift in Sources */,
+				2D8B70291BEFD359E0AD6DAE /* SharedProjects.swift in Sources */,
+				396F7FD33A3724C0EF63CC3D /* SharedThreads.swift in Sources */,
+				EE6F1DC546B67A2335A46B44 /* ShowAllButton.swift in Sources */,
+				D6B5D9FBC0B2C77C203D7F7A /* StepIndicator.swift in Sources */,
 				CB8A9E35C32BDE05193BD8A5 /* Studio.swift in Sources */,
 				C5445144A2066934FB3AC270 /* TeamRow.swift in Sources */,
+				A0808108E2A2198AC8DDE949 /* TeamsHeading.swift in Sources */,
+				769AA63A17875799700A5B88 /* ThreadBubble.swift in Sources */,
+				CAFA68E99954D68B50B8299D /* ToolGrid.swift in Sources */,
+				C674C76AC1092F330151902D /* ToolHeading.swift in Sources */,
+				6D451BB8946D9312844FEC6B /* ToolIcon.swift in Sources */,
+				061F79C25B14E9F3C6FEC122 /* ToolRow.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -264,15 +586,41 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				92080A4E437A40BC4ED89ED2 /* ActivityGrid.swift in Sources */,
+				B234EF028AEF2229E8B14C0D /* AddButton.swift in Sources */,
+				1265CEA68355B0902F3B65C4 /* ArtifactRow.swift in Sources */,
+				28923B972CD812B8A746A3F3 /* AvatarStack.swift in Sources */,
+				DF8F59F8CF3683BB62E66FAB /* BackButton.swift in Sources */,
 				84FC510C4D7F1013CD52812F /* Backgrounds.swift in Sources */,
 				1CA91B9892FDA4852FCCB847 /* ChatHeader.swift in Sources */,
 				B32B7FE3B7CA016AAF2A4AB0 /* Closeup.swift in Sources */,
+				B5881833145C5ADF10310DE2 /* CollaborationCard.swift in Sources */,
 				8F88DCC96A173B20F1D81DFA /* ComposeButton.swift in Sources */,
+				5E068D2F9ADE954D3A6F14BD /* ConnectionButton.swift in Sources */,
+				8E5F966DB0C214F6A13524E8 /* ConnectorMark.swift in Sources */,
+				77BB62192C499B4576389DFB /* ContinueButton.swift in Sources */,
+				996B2B45A168A2C939292CBE /* EarlyAccessBadge.swift in Sources */,
+				94980C538CA43B6AA79E5E8A /* EarlyAccessButton.swift in Sources */,
 				4F95FE231C79698D13B14506 /* MacStudio.swift in Sources */,
+				8C4568246759E38A71D87628 /* MemberAvatar.swift in Sources */,
+				A70908451A4FA25A5E7E686E /* OnboardingButtonStyle.swift in Sources */,
 				73A8D46BCF1A1870D838AE89 /* OnlineBadge.swift in Sources */,
 				A9EE47476761C9530FB55155 /* PostFormat.swift in Sources */,
+				989F7D711F0C9B88F3EE93F9 /* ProjectRow.swift in Sources */,
+				5608020F088E8493659F63A8 /* ReactionPill.swift in Sources */,
+				902E85490E1DE1F9123039D1 /* SharedArtifacts.swift in Sources */,
+				9A6A13467CA510401E187094 /* SharedProjects.swift in Sources */,
+				FD36E5F3DEA87A6509182DE7 /* SharedThreads.swift in Sources */,
+				4E45C8C759D92D7D730B523B /* ShowAllButton.swift in Sources */,
+				64EE5BDE78373F52ADEE7097 /* StepIndicator.swift in Sources */,
 				DC30FA88FBA5E3EFAF60F36C /* Studio.swift in Sources */,
 				2C2BAED9CD98A257F2FD1B33 /* TeamRow.swift in Sources */,
+				D9599C8D9AA601482D432F07 /* TeamsHeading.swift in Sources */,
+				C75B7573F4ACBAAF3E5ECFDA /* ThreadBubble.swift in Sources */,
+				2AE31C0686D1CBD5A88E2B72 /* ToolGrid.swift in Sources */,
+				BA12AA37D0CA07DF2BC5752E /* ToolHeading.swift in Sources */,
+				45357C4C72697EB2CAE7ACB9 /* ToolIcon.swift in Sources */,
+				1CF88203CD6E49DCD3132488 /* ToolRow.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

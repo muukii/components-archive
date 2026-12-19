@@ -29,3 +29,14 @@ enum BackgroundTexture {
             bitmapInfo: [], provider: source, decode: nil, shouldInterpolate: false, intent: .defaultIntent)!
     }()
 }
+
+struct PaperBackground: View {
+    var body: some View {
+        GeometryReader { proxy in
+            RadialGradient(colors: [Color(white: 0.99), Color(white: 0.92)],
+                           center: .center, startRadius: 0, endRadius: max(proxy.size.width, proxy.size.height) * 0.42)
+                .overlay(Image(decorative: BackgroundTexture.grain, scale: 2)
+                    .resizable(resizingMode: .tile).opacity(0.024))
+        }
+    }
+}
